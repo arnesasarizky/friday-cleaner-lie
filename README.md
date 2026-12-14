@@ -12,7 +12,7 @@ to `/output/entry.txt`.
 
 The confession names the mechanism — a diverged main, 43 'wip' commits —
 and frames the force-push as mercy for Monday. No randomness, no
-network, no dependencies.
+network, no dependencies. It lands because the crime sounds like housekeeping and the panic sounds like a plan.
 
 ## Run it
 
